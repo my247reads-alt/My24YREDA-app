@@ -9,7 +9,7 @@ export default function App() {
           Welcome to My247Reads!
         </Text>
         <Text style={styles.subtitle}>
-          Your React Native TypeScript app is ready!
+          Your React Native TypeScript app is ready! love
         </Text>
         
         <View style={styles.buttonContainer}>
